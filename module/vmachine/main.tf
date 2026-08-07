@@ -4,7 +4,6 @@ data "azurerm_subnet" "subnet_block" {
   virtual_network_name = each.value.virtual_network_name
   resource_group_name  = each.value.resource_group_name
 }
-
 resource "azurerm_network_interface" "nic" {
   for_each            = var.vmss
   name                = each.value.nicname
