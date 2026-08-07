@@ -45,7 +45,6 @@ subnet_block = {
     resource_group_name  = "azuredevops"
     virtual_network_name = "vneto1"
     address_prefixes     = ["10.0.1.0/24"]
-
   }
 }
 vmss = {
